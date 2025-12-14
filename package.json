@@ -1,0 +1,32 @@
+{
+  "name": "test-types",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@atlaskit/avatar": "^25.6.0",
+    "@atlaskit/css": "^0.17.1",
+    "@atlaskit/css-reset": "^7.3.9",
+    "@atlaskit/lozenge": "^13.1.2",
+    "@atlaskit/primitives": "^16.4.2",
+    "@atlaskit/tokens": "^8.4.1",
+    "@atlaskit/tooltip": "^20.11.0",
+    "@compiled/react": "^0.18.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@compiled/babel-plugin": "^0.38.1",
+    "@compiled/babel-plugin-strip-runtime": "^0.38.0",
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.9.3"
+  }
+}
